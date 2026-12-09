@@ -40,7 +40,7 @@ The project was developed over two academic terms, with the second term signific
 * Entity Framework Core
 * MySql
 * Identity authentication
-* Bootstrap (if used)
+* Bootstrap
 
 ---
 
